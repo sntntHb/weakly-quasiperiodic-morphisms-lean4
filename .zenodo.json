@@ -1,0 +1,28 @@
+{
+  "title": "Proof of Conjecture 3.3.13.2 (Levé & Richomme, WORDS 2013) in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) unconditional proof of Conjecture 3.3.13.2 (Florence Levé & Gwénaël Richomme, On Quasiperiodic Morphisms, WORDS 2013, LNCS 8079, pp. 181–192; arXiv:1304.6280 Section 6) as listed in Jean Néraud, Ten Conferences WORDS: Open Problems and Conjectures (arXiv:1705.04055, Section 3.3; FORM-20735).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1304.6280",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1705.04055",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
