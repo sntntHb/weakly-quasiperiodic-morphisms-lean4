@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234819-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4819)
 [![Verify Lean 4](https://github.com/sntntHb/weakly-quasiperiodic-morphisms-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/weakly-quasiperiodic-morphisms-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076062.svg)](https://doi.org/10.5281/zenodo.25076062)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) unconditional proof of **Conjecture 3.3.13.2** (Florence Levé & Gwénaël Richomme, *On Quasiperiodic Morphisms*, WORDS 2013, LNCS 8079, pp. 181–192; `arXiv:1304.6280` Section 6) as listed in Jean Néraud, *Ten Conferences WORDS: Open Problems and Conjectures* (`arXiv:1705.04055`, Section 3.3; `FORM-20735`).
 

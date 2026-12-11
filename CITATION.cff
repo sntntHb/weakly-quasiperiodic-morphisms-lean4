@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/weakly-quasiperiodic-morphisms-lean
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25076062"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25076062"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25076061"
+    description: "Zenodo concept DOI (all versions)"
